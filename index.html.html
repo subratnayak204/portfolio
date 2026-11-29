@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subrat Kumar Nayak | Senior Manager - Indian Bank</title>
+  <meta name="description" content="Personal website of Subrat Kumar Nayak, Senior Manager and Public Sector Banking Professional with Indian Bank since 19 August 2019." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --blue-deep: #002b6b;
+      --blue-royal: #0047a5;
+      --blue-bright: #0059c9;
+      --yellow: #ffd200;
+      --yellow-hover: #ffdf40;
+      --yellow-soft: #fff8d6;
+      --bg: #f2f6fc;
+      --surface: #ffffff;
+      --text: #0f2342;
+      --text-muted: #475b78;
+      --border: #d8e2f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text);
+      background-color: var(--bg);
+      line-height: 1.65;
+    }
+
+    /* Top Navigation */
+    header {
+      background: var(--blue-deep);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid var(--yellow);
+      box-shadow: 0 4px 14px rgba(0, 43, 107, 0.2);
+    }
+
+    .nav-container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0.9rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 1.2rem;
+      text-decoration: none;
+      letter-spacing: 0.3px;
+    }
+
+    .brand span {
+      color: var(--yellow);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+    }
+
+    nav a {
+      color: #e6eefb;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover {
+      color: var(--yellow);
+    }
+
+    .menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      color: var(--yellow);
+      font-size: 1.6rem;
+      cursor: pointer;
+    }
+
+    /* Banner Showcase */
+    .banner-section {
+      background: linear-gradient(180deg, var(--blue-deep) 0%, var(--blue-royal) 100%);
+      padding: 1.5rem 1.5rem 0;
+    }
+
+    .banner-frame {
+      max-width: 1140px;
+      margin: 0 auto;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 3px solid var(--yellow);
+      box-shadow: 0 14px 35px rgba(0, 25, 66, 0.35);
+      background: var(--blue-royal);
+    }
+
+    .banner-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(180deg, var(--blue-royal) 0%, var(--blue-deep) 100%);
+      color: #ffffff;
+      padding: 3.5rem 1.5rem 5.5rem;
+      position: relative;
+    }
+
+    .hero-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--yellow);
+      color: var(--blue-deep);
+      padding: 0.35rem 1rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      margin-bottom: 1.1rem;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(2.2rem, 4.5vw, 3.3rem);
+      line-height: 1.15;
+      margin-bottom: 1rem;
+      color: #ffffff;
+    }
+
+    .hero-subtitle {
+      font-size: 1.1rem;
+      color: #e6eefb;
+      margin-bottom: 1.75rem;
+      max-width: 620px;
+    }
+
+    .hero-subtitle strong {
+      color: var(--yellow);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.85rem 1.7rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--yellow);
+      color: var(--blue-deep);
+      box-shadow: 0 6px 18px rgba(255, 210, 0, 0.28);
+    }
+
+    .btn-primary:hover {
+      background: var(--yellow-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      border: 2px solid var(--yellow);
+      color: #ffffff;
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 210, 0, 0.14);
+    }
+
+    /* Profile Photo Card */
+    .photo-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 3px solid var(--yellow);
+      border-radius: 20px;
+      padding: 0.75rem;
+      max-width: 340px;
+      margin: 0 auto;
+      box-shadow: 0 18px 40px rgba(0, 18, 51, 0.45);
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 14px;
+    }
+
+    .img-fallback {
+      display: none;
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+      color: var(--yellow);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    /* Stats Ribbon */
+    .stats-wrapper {
+      max-width: 1140px;
+      margin: -2.8rem auto 0;
+      padding: 0 1.5rem;
+      position: relative;
+      z-index: 10;
+    }
+
+    .stats-grid {
+      background: var(--surface);
+      border-radius: 14px;
+      box-shadow: 0 12px 32px rgba(0, 43, 107, 0.12);
+      border: 2px solid var(--yellow);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      overflow: hidden;
+    }
+
+    .stat-item {
+      padding: 1.5rem 1rem;
+      text-align: center;
+      border-right: 1px solid var(--border);
+    }
+
+    .stat-item:last-child {
+      border-right: none;
+    }
+
+    .stat-value {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--blue-royal);
+      margin-bottom: 0.25rem;
+    }
+
+    .stat-label {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* Content Sections */
+    .content-section {
+      padding: 4.5rem 1.5rem;
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      margin-bottom: 2.2rem;
+    }
+
+    .section-tag {
+      display: inline-block;
+      background: var(--yellow-soft);
+      color: var(--blue-deep);
+      border-left: 4px solid var(--yellow);
+      padding: 0.2rem 0.75rem;
+      font-weight: 800;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 0.6rem;
+    }
+
+    .section-header h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2rem;
+      color: var(--blue-deep);
+    }
+
+    .about-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--blue-royal);
+      border-radius: 14px;
+      padding: 2.25rem;
+      box-shadow: 0 6px 22px rgba(0, 43, 107, 0.05);
+    }
+
+    .about-box p + p {
+      margin-top: 1rem;
+    }
+
+    /* Grids & Cards */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.8rem;
+      box-shadow: 0 4px 16px rgba(0, 43, 107, 0.04);
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--yellow);
+      box-shadow: 0 12px 28px rgba(0, 43, 107, 0.1);
+    }
+
+    .card-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 10px;
+      background: var(--blue-royal);
+      color: var(--yellow);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.1rem;
+      font-weight: 800;
+      font-size: 1.15rem;
+      border-bottom: 3px solid var(--yellow);
+    }
+
+    .card h3 {
+      color: var(--blue-deep);
+      font-size: 1.15rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+
+    .pill {
+      background: #eef4ff;
+      color: var(--blue-deep);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      border: 1px solid #c9daf8;
+    }
+
+    /* Timeline */
+    .timeline {
+      border-left: 4px solid var(--yellow);
+      padding-left: 1.8rem;
+      margin-left: 0.5rem;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 2rem;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -2.42rem;
+      top: 0.35rem;
+      width: 15px;
+      height: 15px;
+      border-radius: 50%;
+      background: var(--blue-royal);
+      border: 3px solid var(--yellow);
+    }
+
+    .timeline-date {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--blue-royal);
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-bottom: 0.25rem;
+    }
+
+    .timeline-item h3 {
+      color: var(--blue-deep);
+      font-size: 1.18rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .timeline-item p {
+      color: var(--text-muted);
+    }
+
+    /* Values Strip */
+    .values-ribbon {
+      background: var(--yellow);
+      color: var(--blue-deep);
+      text-align: center;
+      padding: 1rem 1.5rem;
+      font-weight: 800;
+      font-size: 1rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    /* Contact Section */
+    .contact-box {
+      background: linear-gradient(135deg, var(--blue-royal) 0%, var(--blue-deep) 100%);
+      color: #ffffff;
+      border-radius: 16px;
+      border: 3px solid var(--yellow);
+      padding: 3.2rem 2rem;
+      text-align: center;
+      box-shadow: 0 14px 35px rgba(0, 43, 107, 0.16);
+    }
+
+    .contact-box h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .contact-box p {
+      color: #e6eefb;
+      max-width: 560px;
+      margin: 0 auto 2rem;
+    }
+
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      color: #ffffff;
+      background: var(--blue-deep);
+      font-size: 0.9rem;
+    }
+
+    footer span {
+      color: var(--yellow);
+      font-weight: 600;
+    }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero-subtitle {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-actions {
+        justify-content: center;
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .stat-item:nth-child(2) {
+        border-right: none;
+      }
+
+      .stat-item:nth-child(1),
+      .stat-item:nth-child(2) {
+        border-bottom: 1px solid var(--border);
+      }
+
+      .grid-2, .grid-3 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      nav ul {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--blue-deep);
+        flex-direction: column;
+        padding: 1.25rem 1.5rem;
+        gap: 1rem;
+        border-bottom: 3px solid var(--yellow);
+      }
+
+      nav ul.active {
+        display: flex;
+      }
+
+      .menu-btn {
+        display: block;
+      }
+
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .stat-item {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .stat-item:last-child {
+        border-bottom: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">Subrat Kumar <span>Nayak</span></a>
+      <button class="menu-btn" aria-label="Toggle menu" onclick="document.getElementById('nav-menu').classList.toggle('active')">&#9776;</button>
+      <nav>
+        <ul id="nav-menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#footprint">Footprint</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Wide Banner Image -->
+  <div class="banner-section">
+    <div class="banner-frame">
+      <img
+        src="banner.jpg"
+        alt="Subrat Kumar Nayak - Senior Manager, Banker in PSB, Indian Bank"
+        onerror="handleImgError(this, 'banner.png', 'Place banner.jpg (or banner.png) in the same folder as index.html')"
+      />
+      <div class="img-fallback"></div>
+    </div>
+  </div>
+
+  <!-- Hero Section with Profile Picture -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="badge">Public Sector Banking &bull; Indian Bank</span>
+        <h1>Subrat Kumar Nayak</h1>
+        <p class="hero-subtitle">
+          <strong>Senior Manager &amp; Branch Head</strong> serving in Public Sector Banking since <strong>19 August 2019</strong>, bringing extensive experience across Rural, Semi-Urban, Urban, and Metro branches.
+        </p>
+        <div class="hero-actions">
+          <a href="#experience" class="btn btn-primary">Explore Career Journey</a>
+          <a href="#contact" class="btn btn-outline">Connect With Me</a>
+        </div>
+      </div>
+
+      <div class="photo-card">
+        <img
+          src="profile.jpg"
+          alt="Subrat Kumar Nayak - Indian Bank"
+          onerror="handleImgError(this, 'profile.png', 'Place profile.jpg (or profile.png) in the same folder as index.html')"
+        />
+        <div class="img-fallback"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Highlights -->
+  <div class="stats-wrapper">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-value" id="years-exp">7+ Years</div>
+        <div class="stat-label">In Public Sector Banking</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value">Scale II &amp; III</div>
+        <div class="stat-label">Metro Branches Headed</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value">3 States</div>
+        <div class="stat-label">Odisha, MP &amp; Maharashtra</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value">All Tiers</div>
+        <div class="stat-label">Rural to Metro Exposure</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <section id="about" class="content-section">
+    <div class="section-header">
+      <span class="section-tag">Profile Summary</span>
+      <h2>About Me</h2>
+    </div>
+    <div class="about-box">
+      <p>
+        I am a dedicated public sector banking professional working with <strong>Indian Bank</strong> since <strong>19 August 2019</strong>. Throughout my journey, I have built deep, practical exposure across diverse banking functions, customer segments, and regional economies.
+      </p>
+      <p>
+        Advancing from <strong>Assistant Manager</strong> to <strong>Senior Manager</strong>, I have worked extensively across <strong>Rural, Semi-Urban, Urban, and Metro</strong> branches. I have proudly headed <strong>Scale II and Scale III branches</strong> in major metro cities including <strong>Indore</strong> and <strong>Mumbai</strong>, while serving customers across <strong>Odisha, Madhya Pradesh, and Maharashtra</strong>.
+      </p>
+    </div>
+  </section>
+
+  <!-- Brand Values Strip -->
+  <div class="values-ribbon">
+    Trust &bull; Service &bull; Financial Solutions
+  </div>
+
+  <!-- Experience Section -->
+  <section id="experience" class="content-section">
+    <div class="section-header">
+      <span class="section-tag">Career &amp; Leadership</span>
+      <h2>Professional Experience</h2>
+    </div>
+
+    <div class="grid-2" style="margin-bottom: 2.2rem;">
+      <div class="card">
+        <div class="card-icon">&#9733;</div>
+        <h3>Branch Head (Scale II &amp; Scale III)</h3>
+        <p>
+          Successfully headed Scale II and Scale III branches in fast-paced metro markets like <strong>Indore</strong> and <strong>Mumbai</strong>, driving branch operations, customer trust, business growth, compliance, and team leadership.
+        </p>
+        <div class="pill-list">
+          <span class="pill">Scale II Branch Head</span>
+          <span class="pill">Scale III Branch Head</span>
+          <span class="pill">Indore &amp; Mumbai</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">&#9878;</div>
+        <h3>Multi-Tier Banking Exposure</h3>
+        <p>
+          Broad field exposure across every banking tier—delivering accessible financial solutions in <strong>Rural &amp; Semi-Urban</strong> areas as well as high-volume service in <strong>Urban &amp; Metro</strong> centers.
+        </p>
+        <div class="pill-list">
+          <span class="pill">Rural</span>
+          <span class="pill">Semi-Urban</span>
+          <span class="pill">Urban</span>
+          <span class="pill">Metro</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-box">
+      <h3 style="color: var(--blue-deep); margin-bottom: 1.5rem; font-size: 1.25rem;">Career Progression at Indian Bank</h3>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-date">Leadership Role</div>
+          <h3>Senior Manager &amp; Branch Head (Scale II / Scale III)</h3>
+          <p>Heading metro branches in Indore and Mumbai—managing branch profitability, credit &amp; deposit growth, regulatory compliance, and customer-first service.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">Core Banking Roles</div>
+          <h3>Assistant Manager &amp; Diverse Branch Functions</h3>
+          <p>Handled critical operational and frontline banking responsibilities across Rural, Semi-Urban, and Urban branches.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">19 August 2019</div>
+          <h3>Joined Indian Bank</h3>
+          <p>Started my career in Public Sector Banking, committed to customer trust and dependable financial solutions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Geographic Footprint -->
+  <section id="footprint" class="content-section" style="padding-top: 1rem;">
+    <div class="section-header">
+      <span class="section-tag">Regional Experience</span>
+      <h2>States &amp; Key Cities Served</h2>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <div class="card-icon">01</div>
+        <h3>Odisha</h3>
+        <p>Served diverse communities with strong grassroots banking experience and customer relationship management.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">02</div>
+        <h3>Madhya Pradesh</h3>
+        <p>Delivered banking excellence across the state, including leading Scale II/III metro branch operations in <strong>Indore</strong>.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">03</div>
+        <h3>Maharashtra</h3>
+        <p>Headed metro branch operations in <strong>Mumbai</strong>, catering to dynamic retail and commercial banking needs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="content-section">
+    <div class="contact-box">
+      <h2>Connect With Me</h2>
+      <p>
+        Open to professional networking, banking discussions, and connecting with colleagues and peers across the financial sector.
+      </p>
+      <div class="contact-links">
+        <!-- EDIT YOUR EMAIL AND LINKEDIN BELOW -->
+        <a href="mailto:subratnayak204@gmail.com" class="btn btn-primary">Email Me</a>
+        <a href="https://www.linkedin.com/in/subrat-kumar-nayak-0b888792?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn Profile</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; <span id="current-year"></span> <span>Subrat Kumar Nayak</span> &bull; Banking Customer Trust</p>
+  </footer>
+
+  <script>
+    // Automatically try .png if .jpg is not found
+    function handleImgError(img, altSrc, message) {
+      if (!img.dataset.triedPng) {
+        img.dataset.triedPng = "true";
+        img.src = altSrc;
+      } else {
+        img.style.display = "none";
+        const fallback = img.nextElementSibling;
+        if (fallback) {
+          fallback.textContent = message;
+          fallback.style.display = "block";
+        }
+      }
+    }
+
+    // Automatically calculate years of banking experience since 19 Aug 2019
+    const startDate = new Date('2019-08-19');
+    const today = new Date();
+    let years = today.getFullYear() - startDate.getFullYear();
+    const monthDiff = today.getMonth() - startDate.getMonth();
+    if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < startDate.getDate())) {
+      years--;
+    }
+    document.getElementById('years-exp').textContent = years + '+ Years';
+    document.getElementById('current-year').textContent = today.getFullYear();
+
+    // Close mobile menu on click
+    document.querySelectorAll('#nav-menu a').forEach(link => {
+      link.addEventListener('click', () => {
+        document.getElementById('nav-menu').classList.remove('active');
+      });
+    });
+  </script>
+
+</body>
+</html>
